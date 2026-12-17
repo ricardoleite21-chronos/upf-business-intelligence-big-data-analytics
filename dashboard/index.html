@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Education Intelligence | Painel executivo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><span class="symbol">E</span><div><strong>Education Intelligence</strong><small>Inteligência de negócios · Dados sintéticos</small></div></div><span class="year">Coortes 2023</span></header>
+<main>
+<section class="heading"><div><h1>Indicadores educacionais</h1><p>Captação, permanência e desempenho financeiro por coorte de inscrição.</p></div><button id="reset">Limpar filtros</button></section>
+<section class="filters" aria-label="Filtros"><label>Campus<select id="campus"></select></label><label>Curso<select id="course"></select></label><label>Canal<select id="channel"></select></label><label>Mês de inscrição<select id="month"></select></label></section>
+<p role="status" id="status" aria-live="polite"></p>
+<div class="metrics" id="metrics"></div>
+<div class="charts">
+<section class="panel"><h2>Funil de captação</h2><p>Inscrições, matrículas e alunos ativos</p><div id="funnel" class="bars"></div></section>
+<section class="panel"><h2>Evolução mensal</h2><p>Matrículas por mês da inscrição</p><div id="months" class="bars"></div></section>
+<section class="panel"><h2>Conversão por curso</h2><p>Matriculados / inscrições</p><div id="courses" class="bars"></div></section>
+<section class="panel"><h2>Recebimentos e saldo</h2><p>Valores fictícios em reais</p><div id="financial" class="bars"></div></section>
+</div>
+<section class="panel"><h2>Desempenho por campus</h2><div class="scroll"><table><thead><tr><th>Campus</th><th>Inscrições</th><th>Matrículas</th><th>Conversão</th><th>Evasão</th><th>Recebido</th></tr></thead><tbody id="table"></tbody></table></div></section>
+<footer>Laboratório independente · UPF, curso de extensão de 40h · Todas as informações operacionais são simuladas. Valores financeiros representam a coorte, não fluxo de caixa.</footer>
+</main><script src="dataset.js"></script><script src="app.js"></script></body></html>

@@ -1,0 +1,12 @@
+# Crie cada campo calculado individualmente (nomes entre aspas; adequar localidade).
+Inscrições = COUNT([application_id])
+Matrículas = SUM([enrolled])
+Evadidos = SUM([dropped])
+Ativos = SUM([active])
+Conversão % = IF COUNT([application_id])=0 THEN NULL ELSE SUM([enrolled])/COUNT([application_id]) END
+Evasão % = IF SUM([enrolled])=0 THEN NULL ELSE SUM([dropped])/SUM([enrolled]) END
+Retenção % = IF SUM([enrolled])=0 THEN NULL ELSE SUM([active])/SUM([enrolled]) END
+Faturado R$ = SUM([billed_cents])/100
+Recebido R$ = SUM([paid_cents])/100
+Saldo R$ = SUM([outstanding_cents])/100
+Saldo % = IF SUM([billed_cents])=0 THEN NULL ELSE SUM([outstanding_cents])/SUM([billed_cents]) END

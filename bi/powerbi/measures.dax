@@ -1,0 +1,13 @@
+// Inserir cada medida separadamente na tabela fact_application do Power BI.
+// Ajustar separadores de argumentos (vírgula/ponto e vírgula) conforme a localidade.
+Inscrições = COUNTROWS(fact_application)
+Matrículas = SUM(fact_application[enrolled])
+Evadidos = SUM(fact_application[dropped])
+Ativos = SUM(fact_application[active])
+Conversão % = DIVIDE([Matrículas], [Inscrições])
+Evasão % = DIVIDE([Evadidos], [Matrículas])
+Retenção % = DIVIDE([Ativos], [Matrículas])
+Faturado R$ = DIVIDE(SUM(fact_application[billed_cents]), 100)
+Recebido R$ = DIVIDE(SUM(fact_application[paid_cents]), 100)
+Saldo R$ = DIVIDE(SUM(fact_application[outstanding_cents]), 100)
+Saldo % = DIVIDE([Saldo R$], [Faturado R$])

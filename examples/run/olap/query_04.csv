@@ -1,0 +1,19 @@
+campus,course,applications,enrollments,dropouts
+Campus Centro,Pedagogia,270,188,21
+Campus Centro,Engenharia de Produção,264,180,16
+Campus Centro,Administração,278,177,25
+Campus Centro,Sistemas de Informação,268,175,22
+Campus Centro,Análise de Sistemas,262,174,23
+Campus Centro,Ciência de Dados,259,161,21
+Campus Norte,Pedagogia,283,179,22
+Campus Norte,Administração,260,162,21
+Campus Norte,Sistemas de Informação,246,160,11
+Campus Norte,Análise de Sistemas,268,153,18
+Campus Norte,Ciência de Dados,258,145,26
+Campus Norte,Engenharia de Produção,231,128,20
+Campus Sul,Sistemas de Informação,288,183,23
+Campus Sul,Ciência de Dados,295,183,16
+Campus Sul,Análise de Sistemas,280,175,16
+Campus Sul,Pedagogia,274,167,16
+Campus Sul,Administração,263,160,12
+Campus Sul,Engenharia de Produção,253,139,15

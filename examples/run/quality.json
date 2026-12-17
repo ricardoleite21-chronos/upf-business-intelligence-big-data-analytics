@@ -1,0 +1,18 @@
+{
+  "input_rows": 4809,
+  "distinct_rows": 4806,
+  "exact_duplicates": 3,
+  "accepted": 4800,
+  "rejected": 6,
+  "warehouse_rows": 4800,
+  "cube_rows": 864,
+  "foreign_key_check": "ok",
+  "integrity_check": "ok",
+  "executed_sql_queries": 7,
+  "spark_version": "4.1.0",
+  "seed": 2023,
+  "raw_sha256": "7af83ce2ecedf5cf49aa9e6d73907e3015218675a7480c620c2a099478b4903c",
+  "elapsed_seconds": 11.92,
+  "mode": "local[2]",
+  "synthetic": true
+}

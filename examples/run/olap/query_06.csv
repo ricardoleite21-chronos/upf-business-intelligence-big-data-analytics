@@ -1,0 +1,19 @@
+campus,course,enrollments,campus_rank
+Campus Centro,Pedagogia,188,1
+Campus Centro,Engenharia de Produção,180,2
+Campus Centro,Administração,177,3
+Campus Centro,Sistemas de Informação,175,4
+Campus Centro,Análise de Sistemas,174,5
+Campus Centro,Ciência de Dados,161,6
+Campus Norte,Pedagogia,179,1
+Campus Norte,Administração,162,2
+Campus Norte,Sistemas de Informação,160,3
+Campus Norte,Análise de Sistemas,153,4
+Campus Norte,Ciência de Dados,145,5
+Campus Norte,Engenharia de Produção,128,6
+Campus Sul,Ciência de Dados,183,1
+Campus Sul,Sistemas de Informação,183,1
+Campus Sul,Análise de Sistemas,175,2
+Campus Sul,Pedagogia,167,3
+Campus Sul,Administração,160,4
+Campus Sul,Engenharia de Produção,139,5

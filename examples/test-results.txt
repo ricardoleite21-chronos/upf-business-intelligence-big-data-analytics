@@ -1,0 +1,27 @@
+test_amounts (test_project.TestExecutedPipeline.test_amounts) ... ok
+test_bi_exports (test_project.TestExecutedPipeline.test_bi_exports) ... ok
+test_certification_file (test_project.TestExecutedPipeline.test_certification_file) ... ok
+test_conflicting_id_absent (test_project.TestExecutedPipeline.test_conflicting_id_absent) ... ok
+test_dashboard_aggregates (test_project.TestExecutedPipeline.test_dashboard_aggregates) ... ok
+test_dimensions (test_project.TestExecutedPipeline.test_dimensions) ... ok
+test_grain (test_project.TestExecutedPipeline.test_grain) ... ok
+test_integrity (test_project.TestExecutedPipeline.test_integrity) ... ok
+test_kpis (test_project.TestExecutedPipeline.test_kpis) ... ok
+test_no_non_enrolled_billing (test_project.TestExecutedPipeline.test_no_non_enrolled_billing) ... ok
+test_real_parquet (test_project.TestExecutedPipeline.test_real_parquet) ... ok
+test_reconciliation (test_project.TestExecutedPipeline.test_reconciliation) ... ok
+test_rejection_reasons (test_project.TestExecutedPipeline.test_rejection_reasons) ... ok
+test_source_hash (test_project.TestExecutedPipeline.test_source_hash) ... ok
+test_spark_rollup_and_cube (test_project.TestExecutedPipeline.test_spark_rollup_and_cube) ... ok
+test_sql_rollup (test_project.TestExecutedPipeline.test_sql_rollup) ... ok
+test_status_flags (test_project.TestExecutedPipeline.test_status_flags) ... ok
+test_warehouse_constraints (test_project.TestExecutedPipeline.test_warehouse_constraints) ... ok
+test_calendar (test_project.TestGenerator.test_calendar) ... ok
+test_count_guard (test_project.TestGenerator.test_count_guard) ... ok
+test_no_injections (test_project.TestGenerator.test_no_injections) ... ok
+test_reproducible (test_project.TestGenerator.test_reproducible) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.068s
+
+OK
